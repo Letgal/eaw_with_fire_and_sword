@@ -1,5 +1,5 @@
-# (WFAS +) modified vanilla UKR, replaces GRY in EAW
 GRY = {
+	# (*) modified vanilla UKR, replaces GRY in EAW
 	male = {
 		names = {
 			Anatoliy Andriy Anton Artem Borys Denys Dmytro Fedir Havrylo Hennadiy Heorhiy Hryhoriy Illya Ivan Kazymyr Kostyantyn Kuzma Kyrylo Leonid Leontiy Lev Maksym Mykhaylo Mykola Mykyta Oleh Oleksandr Oleksiy Omelyan Pavlo Petro Pylyp Roman Sava Semen Serhiy Stanislav Svyatoslav Trokhym Valeriy Vasyl Viktor Vitaliy Vladyslav Volodymyr Yaroslav Yehor Yevhen Yosyp Yukhym Yuriy
@@ -15,5 +15,195 @@ GRY = {
 
 	}
 	#callsigns = { Anvil Hammer Fury Arrow Storm Bear "White Lily" Devil Eagle Falcon Fox Snowflake Greasy Guardian Gunman Hawk Hardball Howl Blizzard Husky Ice Killer Steel Iron Skull Striker Thunder Warrior Wardog Horilka }
+	use_geographical_default_operation_names = yes
+}
+PTG = {
+	# (*) copied SIC from EAW
+	male = {
+		names = {
+			Sebastian Matias Nicolas Samuel Joaquin Martin Jeronimo Emmanuel Maximiliano Rodrigo
+			Agustín Alberto Alejandro Alfonso Álvaro Antonio Arsenio Augusto Baldomero
+			Baltasar Benito Bernardino Bernardo Calixto Carlos Celestino Claudio Cristobal Dámaso
+			Diego Dionisio Eduardo Emilio Federico Felipe Félix Fernando Francisco
+			Gabino Gabriel Gaspar Genaro Gonzalo Ignacio Isidro Jacobo Jaime
+			Joaquín José Juan Julio Leopoldo Lorenzo
+			Luis Manuel Marcelo Mariano Mateo Melchor Miguel Nicolás Pablo Pascual
+			Pedro Rafael Raimundo Ramón Ricardo Santiago Sebastián Segismundo Valeriano Vicente
+		}
+	}
+	female = {
+		names = {
+			Sofia Mariana Carmen Gabriela Victoria Lucia Sara Samanta Catalina Julieta Antonella
+			Adelita Araceli Belén Camila Candelaria Consuelo Cristina Delfina Esperanza Elena
+			Fidelia Graciela Irene Isadora Isabella Ximena Luciana Lucrecia María Marisol
+			Noemí Nohemi Valentina Valeria Rocío Socorro Sofía Teófila Amaranta Úrsula Rebeca Remedios
+		}
+	}
+	surnames = {
+		Garragris "Pluma de Tormenta" Cresta Cola Pico Ala Remontarse Volar
+	}
+	callsigns = { Falcon Bravo Condor Cloudpiercer Salty Pepe }
+	use_geographical_default_operation_names = yes
+}
+COL = {
+	# (*) copied SIC from EAW
+	male = {
+		names = {
+			Sebastian Matias Nicolas Samuel Joaquin Martin Jeronimo Emmanuel Maximiliano Rodrigo
+			Agustín Alberto Alejandro Alfonso Álvaro Antonio Arsenio Augusto Baldomero
+			Baltasar Benito Bernardino Bernardo Calixto Carlos Celestino Claudio Cristobal Dámaso
+			Diego Dionisio Eduardo Emilio Federico Felipe Félix Fernando Francisco
+			Gabino Gabriel Gaspar Genaro Gonzalo Ignacio Isidro Jacobo Jaime
+			Joaquín José Juan Julio Leopoldo Lorenzo
+			Luis Manuel Marcelo Mariano Mateo Melchor Miguel Nicolás Pablo Pascual
+			Pedro Rafael Raimundo Ramón Ricardo Santiago Sebastián Segismundo Valeriano Vicente
+		}
+	}
+	female = {
+		names = {
+			Sofia Mariana Carmen Gabriela Victoria Lucia Sara Samanta Catalina Julieta Antonella
+			Adelita Araceli Belén Camila Candelaria Consuelo Cristina Delfina Esperanza Elena
+			Fidelia Graciela Irene Isadora Isabella Ximena Luciana Lucrecia María Marisol
+			Noemí Nohemi Valentina Valeria Rocío Socorro Sofía Teófila Amaranta Úrsula Rebeca Remedios
+		}
+	}
+	surnames = {
+		Garragris "Pluma de Tormenta" Cresta Cola Pico Ala Remontarse Volar
+	}
+	callsigns = { Falcon Bravo Condor Cloudpiercer Salty Pepe }
+	use_geographical_default_operation_names = yes
+}
+BLS = {
+	# (*) copied SIC from EAW
+	male = {
+		names = {
+			Sebastian Matias Nicolas Samuel Joaquin Martin Jeronimo Emmanuel Maximiliano Rodrigo
+			Agustín Alberto Alejandro Alfonso Álvaro Antonio Arsenio Augusto Baldomero
+			Baltasar Benito Bernardino Bernardo Calixto Carlos Celestino Claudio Cristobal Dámaso
+			Diego Dionisio Eduardo Emilio Federico Felipe Félix Fernando Francisco
+			Gabino Gabriel Gaspar Genaro Gonzalo Ignacio Isidro Jacobo Jaime
+			Joaquín José Juan Julio Leopoldo Lorenzo
+			Luis Manuel Marcelo Mariano Mateo Melchor Miguel Nicolás Pablo Pascual
+			Pedro Rafael Raimundo Ramón Ricardo Santiago Sebastián Segismundo Valeriano Vicente
+		}
+	}
+	female = {
+		names = {
+			Sofia Mariana Carmen Gabriela Victoria Lucia Sara Samanta Catalina Julieta Antonella
+			Adelita Araceli Belén Camila Candelaria Consuelo Cristina Delfina Esperanza Elena
+			Fidelia Graciela Irene Isadora Isabella Ximena Luciana Lucrecia María Marisol
+			Noemí Nohemi Valentina Valeria Rocío Socorro Sofía Teófila Amaranta Úrsula Rebeca Remedios
+		}
+	}
+	surnames = {
+		Garragris "Pluma de Tormenta" Cresta Cola Pico Ala Remontarse Volar
+	}
+	callsigns = { Falcon Bravo Condor Cloudpiercer Salty Pepe }
+	use_geographical_default_operation_names = yes
+}
+LAN = {
+	# (*) copied SIC from EAW
+	male = {
+		names = {
+			Sebastian Matias Nicolas Samuel Joaquin Martin Jeronimo Emmanuel Maximiliano Rodrigo
+			Agustín Alberto Alejandro Alfonso Álvaro Antonio Arsenio Augusto Baldomero
+			Baltasar Benito Bernardino Bernardo Calixto Carlos Celestino Claudio Cristobal Dámaso
+			Diego Dionisio Eduardo Emilio Federico Felipe Félix Fernando Francisco
+			Gabino Gabriel Gaspar Genaro Gonzalo Ignacio Isidro Jacobo Jaime
+			Joaquín José Juan Julio Leopoldo Lorenzo
+			Luis Manuel Marcelo Mariano Mateo Melchor Miguel Nicolás Pablo Pascual
+			Pedro Rafael Raimundo Ramón Ricardo Santiago Sebastián Segismundo Valeriano Vicente
+		}
+	}
+	female = {
+		names = {
+			Sofia Mariana Carmen Gabriela Victoria Lucia Sara Samanta Catalina Julieta Antonella
+			Adelita Araceli Belén Camila Candelaria Consuelo Cristina Delfina Esperanza Elena
+			Fidelia Graciela Irene Isadora Isabella Ximena Luciana Lucrecia María Marisol
+			Noemí Nohemi Valentina Valeria Rocío Socorro Sofía Teófila Amaranta Úrsula Rebeca Remedios
+		}
+	}
+	surnames = {
+		Garragris "Pluma de Tormenta" Cresta Cola Pico Ala Remontarse Volar
+	}
+	callsigns = { Falcon Bravo Condor Cloudpiercer Salty Pepe }
+	use_geographical_default_operation_names = yes
+}
+CHL = {
+	# (*) copied SIC from EAW
+	male = {
+		names = {
+			Sebastian Matias Nicolas Samuel Joaquin Martin Jeronimo Emmanuel Maximiliano Rodrigo
+			Agustín Alberto Alejandro Alfonso Álvaro Antonio Arsenio Augusto Baldomero
+			Baltasar Benito Bernardino Bernardo Calixto Carlos Celestino Claudio Cristobal Dámaso
+			Diego Dionisio Eduardo Emilio Federico Felipe Félix Fernando Francisco
+			Gabino Gabriel Gaspar Genaro Gonzalo Ignacio Isidro Jacobo Jaime
+			Joaquín José Juan Julio Leopoldo Lorenzo
+			Luis Manuel Marcelo Mariano Mateo Melchor Miguel Nicolás Pablo Pascual
+			Pedro Rafael Raimundo Ramón Ricardo Santiago Sebastián Segismundo Valeriano Vicente
+		}
+	}
+	female = {
+		names = {
+			Sofia Mariana Carmen Gabriela Victoria Lucia Sara Samanta Catalina Julieta Antonella
+			Adelita Araceli Belén Camila Candelaria Consuelo Cristina Delfina Esperanza Elena
+			Fidelia Graciela Irene Isadora Isabella Ximena Luciana Lucrecia María Marisol
+			Noemí Nohemi Valentina Valeria Rocío Socorro Sofía Teófila Amaranta Úrsula Rebeca Remedios
+		}
+	}
+	surnames = {
+		Garragris "Pluma de Tormenta" Cresta Cola Pico Ala Remontarse Volar
+	}
+	callsigns = { Falcon Bravo Condor Cloudpiercer Salty Pepe }
+	use_geographical_default_operation_names = yes
+}
+OPN = {
+	# (*) copied HLR from EAW
+	male = {
+		names = { Maximilian Felix Erich Gerhard Gunther Otto Walter Wilhelm Heinz Hermann Heinrich
+			Theodor Hans Anton Joachim Max Emil Peter Fritz Otto Adolf Tobias Staffan Marco Karl Chiron
+			Ancietus Reinhold August Elias Harald Eggert Konrad Fritz Cornelius Erhard Horst Herbert Rolf
+			Wilhelm Erwin Wolfgang Kalus Friedrich Rikard Siegfried Gustav Heinrich Waldemar Theodor Ludwig
+			Oskar Ferdinand Albrecht Reinhardt Strom
+		}
+	}
+	female = {
+		names = { Jessica Emma Hanna Sofia Marie Iris Elsa Victoria Karin Ingrid Margarethe Edith Erna Mia Theresa
+		Pauline Louisa Luoise Clara Sara Karja Eva Sophie Carla Gretchen Kathrine Heidi Lorelei Regitze Ilsa Wilhelmina
+		Ulrike Sieglinde Wanda Ulla Ingeborg Charlotte Hedwig Irene Rita Anne Elsbeth Elisabeth Rosa Sonja Barbara Brunhilde
+		}
+	}
+	surnames = {
+		Greytalon Mistfeather Stormfeather Raincrest Hellcrest Bronzetail Thundertail Mudbeak Helltalon Duskwing
+		Darkclaw Grimwing Grimclaw Hardbeak Silverplume Beamclaw Stormborn Goldplume Whitefeather Starbill
+		Sunclaw Rainfeather Rockbeak Bluebeak Silverwing Blackfeather Sterbenclaw Windwing Lighttalon Sunwing
+	}
+	callsigns = { "Bubi" "Assi" "The Black Devil" "Dolfo" "Ripper" "Petit Rouge" "Pritzl" "Hero" "Pebbles" "Reeste" }
+	use_geographical_default_operation_names = yes
+}
+NFR = {
+	# (*) copied GRU from EAW
+	male = {
+		names = {
+			Antoni Jakub Jan Szymon Franciszek Filip Grzegorz Michał Mikołaj Tomasz Wojciech Kacper
+		}
+		surnames = {
+			Szaryszpon Piórkomgły Piórkoburzy Deszczówka Skrzydło Dziób Pazur Napiórkowski
+		}
+	}
+	female = {
+		names = {
+			Julia Zuzanna Zofia Lena Maja Hanna Amelia Alicja Natalia Wiktoria
+		}
+		surnames = {
+			Szaryszpon Piórkomgła Piórkoburza Deszczówka Skrzydło Dziób Pazur Napiórkowska
+		}
+	}
+	surnames = {
+		
+	}
+	callsigns = {
+		Szturmowiec Ox Dziubek Tolo "Free Flier" Stormwing
+	}
 	use_geographical_default_operation_names = yes
 }

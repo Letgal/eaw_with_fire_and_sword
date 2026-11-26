@@ -67,4 +67,24 @@ effect = {
 	}
 }
 }
+
+on_leave_faction = {
+effect = {
+	if = {
+		limit = {
+			OR = {
+				tag = PTG
+				tag = COL
+				tag = BLS
+				tag = LAN
+				tag = CHL
+				tag = OPN
+				tag = NFR
+			}
+		}
+		drop_cosmetic_tag = yes
+		reapply_secondary_cosmetic_tags = yes
+	}
+}
+}
 }

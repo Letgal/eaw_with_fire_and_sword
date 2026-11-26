@@ -205,3 +205,23 @@ create_equipment_variant = { ## BB ##
 		rear_1_custom_slot = ship_anti_air_1
 	}
 }
+
+# (WFAS +)
+set_cosmetic_tag = GRU_city_state
+
+set_autonomy = { target = NFR autonomous_state = autonomy_colony }
+
+create_faction = GRU_confed_faction
+add_to_faction = PTG
+add_to_faction = COL
+add_to_faction = BLS
+add_to_faction = LAN
+add_to_faction = CHL
+add_to_faction = OPN
+PTG = { set_cosmetic_tag = GRU_confed_member }
+COL = { set_cosmetic_tag = GRU_confed_member }
+BLS = { set_cosmetic_tag = GRU_confed_member }
+LAN = { set_cosmetic_tag = GRU_confed_member }
+CHL = { set_cosmetic_tag = GRU_confed_member }
+OPN = { set_cosmetic_tag = GRU_confed_member }
+NFR = { set_cosmetic_tag = GRU_confed_member }

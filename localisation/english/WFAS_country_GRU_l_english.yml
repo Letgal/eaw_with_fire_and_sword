@@ -1,0 +1,8 @@
+﻿l_english:
+### COUNTRY NAMES & COSMETIC TAGS ###
+ GRU_city_state: "Riaportu"
+ GRU_city_state_DEF: "Riaportu"
+ GRU_city_state_ADJ: "Riaportu"
+
+### FACTIONS ###
+ GRU_confed_faction: "Gryphussian Confederation"
