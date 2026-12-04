@@ -18,6 +18,31 @@ spriteTypes = {
 		texturefile = "gfx/interface/country_selection_screen/bookmark_WFAS_art.dds"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_WFAS_bookmark_map_GRY"
+		texturefile = "gfx/interface/country_selection_screen/Griffonia/GRY.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_WFAS_bookmark_map_LUS"
+		texturefile = "gfx/interface/country_selection_screen/Griffonia/LUS.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_WFAS_bookmark_map_GRW"
+		texturefile = "gfx/interface/country_selection_screen/Griffonia/GRW.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_WFAS_bookmark_map_BRF"
+		texturefile = "gfx/interface/country_selection_screen/Griffonia/BRF.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_WFAS_bookmark_map_GRU"
+		texturefile = "gfx/interface/country_selection_screen/Griffonia/GRU.dds"
+		legacy_lazy_load = no
+	}
 
 	# TEXTICONS
 	spriteType = {
