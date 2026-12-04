@@ -1021,3 +1021,7 @@ NFR = {
 	color = rgb { 175 98 137 }
 	color_ui = rgb { 175 98 137 }
 }
+GAP = {
+	color = rgb { 21 38 66 }
+	color_ui = rgb { 21 38 66 }
+}

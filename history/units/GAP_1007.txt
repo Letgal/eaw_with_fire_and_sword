@@ -1,0 +1,62 @@
+﻿### TEMPLATES ###
+division_template = {
+	name = "Peasant Levy"
+	priority = 0
+	division_names_group = LUS_IRR_01
+	template_counter = 14
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Militia Guard"
+	division_names_group = GAP_MIL_01
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+		militia = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Knight Regiment"
+	priority = 2
+	division_names_group = GAP_KNI_01
+	regiments = {
+		knights = { x = 0 y = 0 }
+		knights = { x = 0 y = 1 }
+		knights = { x = 0 y = 2 }
+		knights = { x = 1 y = 0 }
+		knights = { x = 1 y = 1 }
+		knights = { x = 1 y = 2 }
+	}
+}
+
+### STARTING DIVISIONS ###
+units = {
+	division = {
+		name = "Peasant Levy"
+		location = 4649
+		division_template = "Peasant Levy"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.15
+	}
+	division = {
+		name = "Peasant Levy"
+		location = 9782
+		division_template = "Peasant Levy"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.15
+	}
+	division = {
+		name = "Peasant Levy"
+		location = 12355
+		division_template = "Peasant Levy"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.15
+	}
+}

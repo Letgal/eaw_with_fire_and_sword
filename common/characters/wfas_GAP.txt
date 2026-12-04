@@ -1,0 +1,12 @@
+characters = {
+	GAP_trees = {
+		name = GAP_trees
+		portraits = { civilian = { large = "gfx/leaders/GAP/trees.tga" } }
+		country_leader = {
+			#desc = GAP_trees_desc
+			ideology = anarchism
+			traits = { }
+			expire = 1965.1.1
+		}
+	}
+}

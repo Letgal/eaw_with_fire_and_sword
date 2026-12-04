@@ -1,0 +1,9 @@
+ideas = {
+	country = {
+		GAP_last_stand = {
+			picture = ast_volunteer_defence_corps
+			allowed = { original_tag = GAP }
+			modifier = { surrender_limit = 0.5 }
+		}
+	}
+}

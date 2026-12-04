@@ -1,0 +1,11 @@
+﻿l_english:
+### COUNTRY NAMES & COSMETIC TAGS ###
+ GAP: "Acute Forest" # or: Peasant Militia of the Acute Forest; Green Army of Prywhen
+ GAP_DEF: "the Acute Forest"
+ GAP_ADJ: "Acute Forest"
+
+### CHARACTERS ###
+ GAP_trees: "Among the Trees"
+
+### IDEAS ###
+ GAP_last_stand: "Last Stand"

@@ -11,20 +11,44 @@ state={
 	buildings_max_level_factor=1.00
 
 	history={
-		owner = GRW
+		owner = GAP
+		add_core_of = GAP
 		add_core_of = GRW
 		add_core_of = BRF
 
 		victory_points = { 4592 1 }
 
 		# (WFAS PCWM +)
-		BRF = {
+		GRW = {
+			set_province_controller = 1545
+			set_province_controller = 1693
+			set_province_controller = 1732
+			set_province_controller = 1806
+			set_province_controller = 1968
+			set_province_controller = 4592
+			set_province_controller = 5199
+			set_province_controller = 7526
+			set_province_controller = 7613
 			set_province_controller = 7670
+			set_province_controller = 7767
+			set_province_controller = 7897
 			set_province_controller = 10317
-			set_province_controller = 10379
+			set_province_controller = 10433
 			set_province_controller = 10463
-			set_province_controller = 10503
-			set_province_controller = 12355
+			set_province_controller = 10698
+			set_province_controller = 10763
+			set_province_controller = 12586
+			set_province_controller = 12848
+		}
+		BRF = {
+			set_province_controller = 5236
+			set_province_controller = 7319
+			set_province_controller = 7404
+			set_province_controller = 7523
+			set_province_controller = 7670
+			set_province_controller = 10289
+			set_province_controller = 10317
+			set_province_controller = 10463
 		}
 	}
 

@@ -1,0 +1,76 @@
+﻿### GENERAL INFO ###
+capital = 605
+set_stability = 0.3
+set_war_support = 0.4
+set_research_slots = 2
+set_convoys = 70
+
+set_oob = GAP_1007
+
+set_country_flag = have_regular_puppets
+set_country_flag = AI_reduced_combat_width_inf
+
+### IDEAS AND DYNAMIC MODIFIERS ###
+add_ideas = {
+	scraping_the_barrel
+	limited_exports
+	tot_economic_mobilisation
+	agrarian_society
+	poor_science_base
+	lack_of_scientists
+	poverty2
+
+	GAP_last_stand
+}
+
+### TECHNOLOGIES ###
+set_technology = {
+	griffon_race = 1
+	tech_griffon_army = 1
+	melee_weapons = 1
+	melee_weapons1 = 1
+	pre_gw_artillery = 1
+	tech_support = 1
+	tech_mountaineers = 1
+}
+actually_fix_weapon_techs = yes #THIS HAS TO BE CALLED IN EVERY HISTORY FILE RIGHT AFTER MAIN set_technology!
+
+set_technology = {
+	torpedo_gunboats = 1
+	early_ship_hull_light = 1
+	basic_battery = 1
+	basic_torpedo = 1
+}
+generic_DD_template = yes
+
+### RULES ###
+set_rule = {
+	can_generate_female_aces = yes
+	can_generate_female_unit_leaders = yes
+	can_generate_female_country_leaders = yes
+}
+
+### CHARACTERS ###
+# Leaders
+recruit_character = GAP_trees
+
+### POLITICAL SETUP ###
+set_politics = {
+	ruling_party = neutrality
+	last_election = 1000.10.10
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = { neutrality = 100 }
+
+### DIPLOMACY ###
+declare_war_on = {
+	target = GRW
+	type = civil_war
+}
+declare_war_on = {
+	target = BRF
+	type = civil_war
+}
+add_civil_war_target = GRW
+add_civil_war_target = BRF

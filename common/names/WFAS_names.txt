@@ -207,3 +207,19 @@ NFR = {
 	}
 	use_geographical_default_operation_names = yes
 }
+GAP = {
+	# (*) copied GRW from EAW
+	male = {
+		names = {
+			Gheorghe Ioan Vasile Constantin Ion Lexandru Nicolae Kihai Dumitru Andrei Denis Augustin Ionel Geza Dragomir Stefan Nic Varujan Simu
+		}
+	}
+	female = {
+		names = { Maria Elena Ana Ioana Kihaela Andreea Cristina Mariana Lexandra }
+	}
+	surnames = {
+		Popa Popescu Radu Dumitru Stan Stoica Matei Ciobanu Ionescu Rusu "de Temsoar" "de Kivessin" "de Larios"
+	}
+	callsigns = { "Captain" "Nails" "Echo" "Fives" "Commiebait" "Hevy" "Cutup" }
+	use_geographical_default_operation_names = yes
+}
