@@ -16,6 +16,15 @@
  FOCUS_FILTER_NO_EFFECTS: "No Effects" # (RCW)
 
 ### MODIFIERS & THEIR LOC ###
+ prestige_gain: "Prestige Gain"
+ prestige_gain_var: "$prestige_gain$: [?prestige_gain|2%+=]"
+ prestige_gain_var_monarch: "  - $prestige_gain$: [?prestige_gain_monarch|2%+=]"
+ prestige_gain_tt: " $prestige_gain$: $RIGHT|2%+=$"
+
+ piety_gain: "Piety Gain"
+ piety_gain_var: "$piety_gain$: [?piety_gain|2%+=]"
+ piety_gain_tt: " $piety_gain$: $RIGHT|2%+=$"
+
  strawberry_production: "Strawberry Production Rate" # (>) add a text icon, haha. ~ L.H.
  strawberry_production_tt: "$strawberry_production$: §G+10%§!"
 

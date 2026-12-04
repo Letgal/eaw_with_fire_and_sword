@@ -475,25 +475,14 @@
  GRY_hryfnytsky_wins_tt: "§G[GRY_borad_grifnitsky.GetName] wins the election!§!" # §P
  GRY_kravelets_wins_tt: "§G[GRY_yeven_krawvelets.GetName] wins the election!§!" # §O
 
- petition_to_archons: "Sends a petition to the Archons requesting to conduct the coronation ceremony."
  bride_yes: "§H[GRY_borad_grifnitsky.GetName]§! has found [GRY_borad_grifnitsky.GetHerselfHimself] a bride"
  spouse_will_complete: "This focus will be started and eventually completed by your spouse"
  country_speeds_up: "[ROOT.GetNonIdeologyNameDefCap] speeds up!"
 
- modify_idea_cultural_revival: "Modify §H$wfas_GRY_cultural_revival$§! by"
- prestige_gain: "Prestige Gain"
- prestige_gain_var: "$prestige_gain$: [?prestige_gain|2%+=]"
- prestige_gain_var_monarch: "  - $prestige_gain$: [?prestige_gain_monarch|2%+=]"
- prestige_gain_tt: " $prestige_gain$: $RIGHT|2%+=$"
-
- piety_gain: "Piety Gain"
- piety_gain_var: "$piety_gain$: [?piety_gain|2%+=]"
- piety_gain_tt: " $piety_gain$: $RIGHT|2%+=$"
-
  improve_srodna_pratsya: "The effect will be applied once you receive the spirit from the §H$GRY_community_creation$§! focus."
 
  unlock_spouse_focuses_on_accept: "\nA small §Yfocus branch§! regarding Borad's §Pspouse§! will be unlocked §Oonce we get an approval§!."
- unlock_spouse_focuses: "Unlocks a small §Yfocus branch§! regarding Borad's §Pspouse§!.\n§gThese focuses will auto-complete with time but you can complete them manually.§! §R(no auto-completion implemented yet)§!"
+ unlock_spouse_focuses: "Unlocks a small §Yfocus branch§! regarding Borad's §Pspouse§!.\n§gThese focuses will auto-complete with time.§!"
 
  ## SCRIPTED LOC
   ARA_margareth_name: "Margareth Featherin"

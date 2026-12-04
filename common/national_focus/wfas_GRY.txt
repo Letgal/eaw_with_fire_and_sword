@@ -60,8 +60,8 @@ focus_tree = {
 		#search_filters = { FOCUS_FILTER_NO_EFFECTS }
 		available = { has_variable = GRY_raid_target }
 		select_effect = {
-			var:GRY_raid_target = { country_event = { id = gryphianhost.139 days = 12 } }
-			country_event = { id = WFAS_gryphia.3 days = 12 random_days = 4 }
+			var:GRY_raid_target = { country_event = { id = gryphianhost.139 days = 8 } }
+			country_event = { id = WFAS_gryphia.3 days = 8 random_days = 3 }
 		}
 		completion_reward = {
 			log = "([GetDate]) [ROOT.GetTag]: focus 'the_raid' (WFAS)"
@@ -1130,7 +1130,10 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			custom_effect_tooltip = modify_idea_cultural_revival
+			custom_effect_tooltip = {
+				localization_key = EFFECT_SWAP_IDEAS_MODIFY
+				REMOVE = wfas_GRY_cultural_revival
+			}
 			add_to_variable = { prestige_gain = 0.05 tooltip = prestige_gain_tt }
 			add_to_variable = { cultural_revival_ppf = 0.05 tooltip = political_power_factor_tt }
 		}
@@ -1167,7 +1170,11 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			custom_effect_tooltip = modify_idea_cultural_revival
+			custom_effect_tooltip = {
+				localization_key = EFFECT_UNLOCK_DECISION_SUBCATEGORY
+				NAME = GRY_fight_the_red_menace
+				CATEGORY = political_actions
+			}
 			add_to_variable = { prestige_gain = 0.05 tooltip = prestige_gain_tt }
 			add_to_variable = { cultural_revival_ppf = 0.05 tooltip = political_power_factor_tt }
 			add_to_variable = { cultural_revival_cgf = -0.05 tooltip = consumer_goods_factor_tt }
