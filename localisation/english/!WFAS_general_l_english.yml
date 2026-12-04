@@ -1,7 +1,7 @@
 ﻿l_english:
 ### COUNTRY SELECTION ###
  WFAS_BOOKMARK: "£WFAS_bookmark_icon£"
- WFAS_BOOKMARK_TT: "§7Evi Valley - With Fire and Sword§!\n\n\n\n\n\n\n£WFAS_bookmark_art£\n\n\n\n\n\n\n§LDescription§!"
+ WFAS_BOOKMARK_TT: "§7Evi Valley - With Fire and Sword§!\n\n\n\n\n\n\n£WFAS_bookmark_art£\n\n\n\n\n\n\n§LA new era has not yet dawned on the Evi valley.§!"
  wfas_GRY_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRY£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$GRY_GATHERING_STORM_DESC$"
  wfas_LUS_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_LUS£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$LUS_GATHERING_STORM_DESC$"
  wfas_GRW_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRW£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$GRW_GATHERING_STORM_DESC$"
