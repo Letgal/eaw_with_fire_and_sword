@@ -15,7 +15,6 @@ state={
 		add_core_of = LUS
 
 		victory_points = { 8003 15 }
-		victory_points = { 10765 1 } # (WFAS +)
 
 		buildings = {
 			infrastructure = 2
@@ -24,9 +23,10 @@ state={
 		}
 
 		# (WFAS +)
-		set_state_name = wfas_STATE_608
-		set_province_name = { id = 8003 name = wfas_VP_8003 }
-		set_province_name = { id = 10765 name = wfas_VP_10765 }
+		victory_points = { 10765 1 }
+		set_state_name = WFAS_STATE_608
+		set_province_name = { id = 8003 name = WFAS_VP_8003 }
+		set_province_name = { id = 10765 name = WFAS_VP_10765 }
 	}
 
 	resources={

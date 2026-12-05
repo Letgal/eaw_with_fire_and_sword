@@ -24,8 +24,8 @@ state={
 		}
 
 		# (WFAS +)
-		set_state_name = wfas_STATE_593
-		set_province_name = { id = 4167 name = wfas_VP_4167 }
-		set_province_name = { id = 8026 name = wfas_VP_8026 }
+		set_state_name = WFAS_STATE_593
+		set_province_name = { id = 4167 name = WFAS_VP_4167 }
+		set_province_name = { id = 8026 name = WFAS_VP_8026 }
 	}
 }

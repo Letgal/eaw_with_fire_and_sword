@@ -1,9 +1,4 @@
 ﻿l_english:
-### STATES & VICTORY POINTS ###
- # (*) moved from replace to be compatible with the Ukrainian localization :) ~ L.H.
- wfas_STATE_613: "Upper Kosarshchyna" # Upper Cropperclaws
- wfas_STATE_631: "Lower Kosarshchyna" # Lower Cropperclaws
-
 ### COSMETIC TAGS ###
  GRY_principality: "Principality of Zaphzia"
  GRY_principality_DEF: "the Principality of Zaphzia"
