@@ -13,5 +13,7 @@ state={
 	history={
 		owner = NFR
 		add_core_of = NFR
+
+		set_state_name = WFAS_STATE_1221
 	}
 }

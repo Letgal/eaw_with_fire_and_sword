@@ -15,5 +15,7 @@ state={
 		add_core_of = OPN
 
 		victory_points = { 9962 1 }
+
+		set_state_name = WFAS_STATE_1222
 	}
 }

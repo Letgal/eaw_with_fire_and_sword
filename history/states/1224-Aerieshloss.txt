@@ -21,6 +21,8 @@ state={
 				bunker = 2
 			}
 		}
+
+		set_state_name = WFAS_STATE_1224
 	}
 
 	resources={

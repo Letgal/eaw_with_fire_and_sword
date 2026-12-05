@@ -20,5 +20,7 @@ state={
 			infrastructure = 2
 			industrial_complex = 1
 		}
+
+		set_state_name = WFAS_STATE_1214
 	}
 }

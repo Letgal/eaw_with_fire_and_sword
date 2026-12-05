@@ -15,5 +15,8 @@ state={
 		add_core_of = NFR
 
 		victory_points = { 10858 1 }
+
+		# (WFAS +)
+		set_province_name = { id = 10858 name = WFAS_VP_10858 }
 	}
 }

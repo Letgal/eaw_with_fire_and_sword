@@ -12,6 +12,9 @@ state = {
             infrastructure = 2
             industrial_complex = 1
         }
+
+		set_state_name = WFAS_STATE_1210
+		set_province_name = { id = 7376 name = WFAS_VP_7376 }
     }
 
     provinces = {

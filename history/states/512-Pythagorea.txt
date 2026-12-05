@@ -26,6 +26,9 @@ state={
 				naval_base = 2
 			}
 		}
+
+		# (WFAS +)
+		set_state_name = WFAS_STATE_512
 	}
 
 	resources={

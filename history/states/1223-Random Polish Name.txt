@@ -13,6 +13,8 @@ state={
 	history = {
 		owner = OPN
 		add_core_of = OPN
+
+		set_state_name = WFAS_STATE_1223
 	}
 
 	resources={
