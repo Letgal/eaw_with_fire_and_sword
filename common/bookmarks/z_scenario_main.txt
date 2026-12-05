@@ -88,6 +88,103 @@ bookmarks = {
 			}
 		}
 
+		"PTG"={
+			minor = yes
+			history = "wfas_PTG_bookmark_desc"
+			ideology = neutrality
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+		"COL"={
+			minor = yes
+			history = "wfas_COL_bookmark_desc"
+			ideology = neutrality
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+		"BLS"={
+			minor = yes
+			history = "wfas_BLS_bookmark_desc"
+			ideology = neutrality
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+		"LAN"={
+			minor = yes
+			history = "wfas_LAN_bookmark_desc"
+			ideology = democratic
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+		"CHL"={
+			minor = yes
+			history = "wfas_CHL_bookmark_desc"
+			ideology = neutrality
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+		"OPN"={
+			minor = yes
+			history = "wfas_OPN_bookmark_desc"
+			ideology = neutrality
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+		"NFR"={
+			minor = yes
+			history = "wfas_NFR_bookmark_desc"
+			ideology = neutrality
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+		"GAP"={
+			minor = yes
+			history = "wfas_GAP_bookmark_desc"
+			ideology = neutrality
+			label = { WFAS_BOOKMARK }
+			ideas = {
+				#
+			}
+			focuses = {
+				#
+			}
+		}
+
 		# Jump to (use Ctrl+F):
 		# (1) Equus
 		# (2) Griffonia

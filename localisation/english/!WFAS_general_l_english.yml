@@ -7,6 +7,14 @@
  wfas_GRW_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRW£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$GRW_GATHERING_STORM_DESC$"
  wfas_BRF_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_BRF£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$BRF_GATHERING_STORM_DESC$"
  wfas_GRU_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$GRU_GATHERING_STORM_DESC$"
+ wfas_PTG_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPythagoros Brief History"
+ wfas_COL_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEcole Brief History"
+ wfas_BLS_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBalisemont Brief History"
+ wfas_LAN_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLanureta Brief History"
+ wfas_CHL_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChloropeia Brief History"
+ wfas_OPN_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOrder of Opinicus Brief History"
+ wfas_NFR_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRU£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNight Forest Autonomy Brief History"
+ wfas_GAP_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRW£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAcute Forest Brief History"
 
 ### FOCUS FILTERS ###
  FOCUS_FILTER_RESOURCES: "Resources"
