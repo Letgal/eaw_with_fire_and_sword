@@ -1,12 +1,6 @@
 debug_decisions = {
 	wfas_load_focus_WFAS = {
-		allowed = {
-			OR = {
-				original_tag = GRY
-				original_tag = LUS
-				original_tag = MER
-			}
-		}
+		allowed = { is_WFAS_touched_nation = yes }
 		visible = { has_country_flag = focus_flag_EAW }
 		available = { is_ai = no }
 		complete_effect = {
@@ -26,13 +20,7 @@ debug_decisions = {
 		}
 	}
 	wfas_load_focus_EAW = {
-		allowed = {
-			OR = {
-				original_tag = GRY
-				original_tag = LUS
-				original_tag = MER
-			}
-		}
+		allowed = { is_WFAS_touched_nation = yes }
 		visible = { NOT = { has_country_flag = focus_flag_EAW } }
 		available = { is_ai = no }
 		complete_effect = {
@@ -47,11 +35,14 @@ debug_decisions = {
 			}
 			else_if = {
 				limit = { original_tag = MER }
-				load_focus_tree = generic_griffon_focus
+				load_focus_tree = generic_focus
 			}
 		}
 	}
-	wfas_refresh_country_focus = { complete_effect = { mark_focus_tree_layout_dirty = yes } }
+	wfas_refresh_country_focus = {
+		allowed = { is_WFAS_touched_nation = yes }
+		complete_effect = { mark_focus_tree_layout_dirty = yes }
+	}
 
 	wfas_GRY_chorna_rada_status = {
 		allowed = { original_tag = GRY }

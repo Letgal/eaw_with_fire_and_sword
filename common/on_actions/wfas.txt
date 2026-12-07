@@ -4,21 +4,32 @@ effect = {
 	every_possible_country = {
 		limit = {
 			is_griffon_race = yes
-			NOT = { original_tag = GRW original_tag = BRF }
+			NOT = {
+				original_tag = GRW
+				original_tag = BRF
+				original_tag = GAP
+			}
 		}
 		# (*) all griffons despise Prywhenians. ~ L.H.
 		add_opinion_modifier = { target = GRW modifier = opinion_prywhenians }
 		add_opinion_modifier = { target = BRF modifier = opinion_prywhenians }
+		add_opinion_modifier = { target = GAP modifier = opinion_prywhenians }
 	}
 	every_country = {
 		limit = {
 			OR = {
-				original_tag = GRY
-				original_tag = LUS
-				original_tag = GRU
+				is_EVI_nation = yes
 				original_tag = BAN
+				original_tag = CYA
+			}
+			NOT = {
+				original_tag = GRW
+				original_tag = BRF
+				original_tag = GAP
+				has_government = communism
 			}
 		}
+		# (*) Evi Valley non-communists also despise PLA. ~ L.H.
 		add_opinion_modifier = { target = GRW modifier = opinion_pry_commies }
 	}
 }
@@ -26,16 +37,19 @@ effect = {
 
 on_government_change = {
 effect = {
-	every_country = {
+	if = {
 		limit = {
 			OR = {
-				original_tag = GRY
-				original_tag = LUS
-				original_tag = GRU
+				is_EVI_nation = yes
 				original_tag = BAN
+				original_tag = CYA
+			}
+			NOT = {
+				original_tag = GRW
+				original_tag = BRF
+				original_tag = GAP
 			}
 		}
-		# (*) Evi valley non-communist nations also despise PLA. ~ L.H.
 		if = {
 			limit = { has_government = communism }
 			remove_opinion_modifier = { target = GRW modifier = opinion_pry_commies }

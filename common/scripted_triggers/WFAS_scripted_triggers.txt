@@ -1,0 +1,25 @@
+is_WFAS_touched_nation = {
+	OR = {
+		original_tag = GRY
+		original_tag = LUS
+		original_tag = MER
+	}
+}
+is_EVI_nation = {
+	# (*) if capital is in the wider Evi Valley region. ~ L.H.
+	capital_scope = {
+		OR = {
+			region = 182
+			region = 183
+			region = 184
+			region = 185
+			region = 199
+			region = 200
+			state = 507 # Salmarkt
+			state = 514 # Chloropeia
+			#state = 595 # Ecole
+			state = 606 # Banditplace
+			state = 663 # Salt Island
+		}
+	}
+}
