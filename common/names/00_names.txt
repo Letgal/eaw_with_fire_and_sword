@@ -3983,7 +3983,7 @@ LUS = {
 	use_geographical_default_operation_names = yes
 }
 
-# (WFAS -) moved to `WFAS_names`
+# (WFAS -) moved to `wfas_names`
 #GRY = {
 #	male = {
 #		names = {

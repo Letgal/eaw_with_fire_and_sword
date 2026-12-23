@@ -1,4 +1,9 @@
 ﻿l_english:
+### BOOKMARKS ###
+ CSS_EquestriaFilter: "£texticon_CSSC_bookmark_equus_icon£" # (*) all un-featured.
+ CSS_GriffoniaFilter: "£texticon_CSSC_bookmark_griffonia_icon£"
+ CSS_ZebricaFilter: "£texticon_CSSC_bookmark_zebrica_icon£"
+
 ### COUNTRY NAMES ###
  # (*) don't be hasty with renaming
  GRY_neutrality: "Gryphian Sich"

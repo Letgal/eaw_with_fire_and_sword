@@ -1,5 +1,5 @@
 technologies = {
-	WFAS_mountain_warfare = {
+	wfas_mountain_warfare = {
 		allow = { always = no }
 		category_all_infantry = {
 			# (?) dunno about these. ~ L.H.

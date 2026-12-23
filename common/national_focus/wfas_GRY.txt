@@ -687,7 +687,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			log = "([GetDate]) [ROOT.GetTag]: focus 'BAN_focus_2' (WFAS)"
-			set_technology = { WFAS_mountain_warfare = 1 }
+			set_technology = { wfas_mountain_warfare = 1 }
 			# (>) add tooltip with modifiers.
 		}
 	}
