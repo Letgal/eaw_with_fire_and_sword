@@ -3965,23 +3965,23 @@ MIT = {
 	use_geographical_default_operation_names = yes
 }
 
-LUS = {
-	male = {
-		names = {
-			László István József János Sándor Ferenc Zoltán Tibor Imre Lajor Gábor Gyorgy Gyula Attila András
-		}
-	}
-	female = {
-		names = {
-			Mária Erzsébet Éva Katalin Ilona Zsuzsanna Anna Ildikó Judit Ágnes Margit Erika Julianna Edit Irén
-		}
-	}
-	surnames = {
-		Nagy Kovács Tóth Szabó Horváth Varga Kiss Molnár Németh Farkas Balogh Papp Takács
-	}
-	callsigns = { "Skyknight" "Lucky Clover" "Greenwing" "Dragon" "Lancer" "Gallant" }
-	use_geographical_default_operation_names = yes
-}
+#LUS = {
+#	male = {
+#		names = {
+#			László István József János Sándor Ferenc Zoltán Tibor Imre Lajor Gábor Gyorgy Gyula Attila András
+#		}
+#	}
+#	female = {
+#		names = {
+#			Mária Erzsébet Éva Katalin Ilona Zsuzsanna Anna Ildikó Judit Ágnes Margit Erika Julianna Edit Irén
+#		}
+#	}
+#	surnames = {
+#		Nagy Kovács Tóth Szabó Horváth Varga Kiss Molnár Németh Farkas Balogh Papp Takács
+#	}
+#	callsigns = { "Skyknight" "Lucky Clover" "Greenwing" "Dragon" "Lancer" "Gallant" }
+#	use_geographical_default_operation_names = yes
+#}
 
 # (WFAS -) moved to `wfas_names`
 #GRY = {

@@ -1,3 +1,4 @@
+### EAW COUNTRIES ###
 GRY = {
 	# (*) modified vanilla UKR, replaces GRY in EAW
 	male = {
@@ -17,6 +18,29 @@ GRY = {
 	#callsigns = { Anvil Hammer Fury Arrow Storm Bear "White Lily" Devil Eagle Falcon Fox Snowflake Greasy Guardian Gunman Hawk Hardball Howl Blizzard Husky Ice Killer Steel Iron Skull Striker Thunder Warrior Wardog Horilka }
 	use_geographical_default_operation_names = yes
 }
+LUS = {
+	# (*) ZORAND names and surnames are based partially upon LUS (EAW) and HUN (vanilla)
+	male = {
+		names = {
+			# ZORAND
+			Alajos Albert András Benedek Bertalan Béla Dániel Dávid Ferenc Gyula György Gábor Gábriel Gáspár Ignác Illés Imre István János József Kálmán Károly Lajos László Mihály Miklós Móric Ottó Pál Péter Roland Simon Sándor Tamás Tibor Tivadar Vilmos Zoltán Zsigmond Ádám Ödön
+		}
+	}
+	female = {
+		names = {
+			# ZORAND
+			Angyalka Anna Aranka Berta Csillag Dorottya Edit Emese Erika Erzsébet Eszter Gabriella Hajnalka Ibolya Ildikó Ilona Irén Judit Julianna Júlia Katalin Konstancia Magdolna Margit Mária Márta Natália Orsolya Piroska Rózsa Sarolt Terézia Zsuzsanna Zsófia Ágnes Ágota Éva
+		}
+	}
+	surnames = {
+		# ZORAND
+		Balogh Balázs Bíró Farkas Fehér Fekete Fodor Gulyás Juhász Kiss Kocsis Kovács Lakatos Lukács Molnár Mészáros Nagy Papp Pintér Simon Szabó Szücs Takács Varga
+	}
+	callsigns = { "Skyknight" "Lucky Clover" "Greenwing" "Dragon" "Lancer" "Gallant" } # preserved from EAW.
+	use_geographical_default_operation_names = yes
+}
+
+### WFAS COUNTRIES ###
 PTG = {
 	# (*) copied SIC from EAW
 	male = {
