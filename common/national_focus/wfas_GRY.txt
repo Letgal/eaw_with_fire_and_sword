@@ -1247,7 +1247,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_land_fund
-		icon = GFX_goal_unknown
+		icon = GFX_goal_agricultural_aid
 		prerequisite = { focus = GRY_physiocracy }
 		relative_position_id = GRY_physiocracy
 		x = -1
@@ -1261,7 +1261,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_community_creation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_usa_guarantee_the_american_dream
 		prerequisite = { focus = GRY_land_fund }
 		relative_position_id = GRY_land_fund
 		x = 0
@@ -1280,7 +1280,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_rural_schools
-		icon = GFX_goal_unknown
+		icon = GFX_goal_PAN_Create_the_Universidad_de_Panama
 		prerequisite = { focus = GRY_community_creation }
 		relative_position_id = GRY_community_creation
 		x = 0
@@ -1295,7 +1295,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_food_industry
-		icon = GFX_goal_unknown
+		icon = GFX_goal_GRY_agriculture
 		prerequisite = { focus = GRY_physiocracy }
 		relative_position_id = GRY_physiocracy
 		x = 1
@@ -1322,7 +1322,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_search_for_coal_basins
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_coal_mining
 		prerequisite = { focus = GRY_food_industry }
 		relative_position_id = GRY_food_industry
 		x = 0
@@ -1357,7 +1357,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_manufactory_modernization
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_modernize_industry
 		prerequisite = { focus = GRY_industrialization }
 		relative_position_id = GRY_industrialization
 		x = -1
@@ -1375,7 +1375,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_advanced_weapons_production
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_combined_arms
 		prerequisite = { focus = GRY_manufactory_modernization }
 		relative_position_id = GRY_manufactory_modernization
 		x = 0
@@ -1393,7 +1393,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_infrastructure_development
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_construct_infrastructure
 		prerequisite = { focus = GRY_industrialization }
 		relative_position_id = GRY_industrialization
 		x = 1
@@ -1410,7 +1410,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_workers_training
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_worker_administration
 		prerequisite = { focus = GRY_infrastructure_development }
 		relative_position_id = GRY_infrastructure_development
 		x = 0
@@ -1424,7 +1424,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_kaiv_polytechnical
-		icon = GFX_goal_unknown
+		icon = GFX_focus_research
 		prerequisite = { focus = GRY_workers_training }
 		relative_position_id = GRY_workers_training
 		x = 0
@@ -1440,7 +1440,7 @@ focus_tree = {
 
 	focus = {
 		id = GRY_first_successes
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_modernizing_agriculture
 		prerequisite = { focus = GRY_community_creation focus = GRY_search_for_coal_basins focus = GRY_advanced_weapons_production focus = GRY_workers_training }
 		relative_position_id = GRY_where_we_are
 		x = 0
@@ -1457,7 +1457,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_subsidies_for_the_farmers
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_agricultural_subsidies
 		prerequisite = { focus = GRY_first_successes }
 		mutually_exclusive = { focus = GRY_centralized_planning }
 		relative_position_id = GRY_first_successes
@@ -1472,7 +1472,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_metal_extraction
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_steel
 		prerequisite = { focus = GRY_subsidies_for_the_farmers }
 		relative_position_id = GRY_subsidies_for_the_farmers
 		x = -2
@@ -1487,7 +1487,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_steam_engines
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SIA_rice_husk_steam_turbines
 		prerequisite = { focus = GRY_metal_extraction }
 		relative_position_id = GRY_metal_extraction
 		x = 0
@@ -1501,7 +1501,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_crystal_extraction
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_crystals
 		prerequisite = { focus = GRY_steam_engines }
 		relative_position_id = GRY_steam_engines
 		x = -1
@@ -1518,7 +1518,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_oil_fields
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_oil_refinery
 		prerequisite = { focus = GRY_steam_engines }
 		relative_position_id = GRY_steam_engines
 		x = 1
@@ -1534,7 +1534,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_flat_land_tax
-		icon = GFX_goal_unknown
+		icon = GFX_focus_PLACEHOLDER
 		prerequisite = { focus = GRY_subsidies_for_the_farmers }
 		relative_position_id = GRY_subsidies_for_the_farmers
 		x = 0
@@ -1548,7 +1548,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_home_made_fertilizers
-		icon = GFX_goal_unknown
+		icon = GFX_focus_CHI_found_fertiliser_plant
 		prerequisite = { focus = GRY_flat_land_tax }
 		relative_position_id = GRY_flat_land_tax
 		x = 0
@@ -1562,7 +1562,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_agronomic_universities
-		icon = GFX_goal_unknown
+		icon = GFX_focus_PLACEHOLDER
 		prerequisite = { focus = GRY_subsidies_for_the_farmers }
 		relative_position_id = GRY_subsidies_for_the_farmers
 		x = 2
@@ -1576,7 +1576,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_centralized_planning
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_central_planning
 		prerequisite = { focus = GRY_first_successes }
 		mutually_exclusive = { focus = GRY_subsidies_for_the_farmers }
 		relative_position_id = GRY_first_successes
@@ -1591,7 +1591,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_local_technical_colleges
-		icon = GFX_goal_unknown
+		icon = GFX_goal_tfv_generic_tech_sharing
 		prerequisite = { focus = GRY_centralized_planning }
 		relative_position_id = GRY_centralized_planning
 		x = -2
@@ -1602,7 +1602,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_mandatory_elementary_education
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_education
 		prerequisite = { focus = GRY_agronomic_universities focus = GRY_local_technical_colleges }
 		relative_position_id = GRY_local_technical_colleges
 		x = -1
@@ -1616,7 +1616,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_progressive_taxation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_PLACEHOLDER
 		prerequisite = { focus = GRY_centralized_planning }
 		relative_position_id = GRY_centralized_planning
 		x = 0
@@ -1627,7 +1627,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_antitrust_laws
-		icon = GFX_goal_unknown
+		icon = GFX_focus_AUS_lawmaking_leniency
 		prerequisite = { focus = GRY_progressive_taxation }
 		relative_position_id = GRY_progressive_taxation
 		x = 0
@@ -1638,7 +1638,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_steady_development
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_modern_society
 		prerequisite = { focus = GRY_home_made_fertilizers focus = GRY_antitrust_laws }
 		relative_position_id = GRY_antitrust_laws
 		x = -3
@@ -1649,7 +1649,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_cossack_mace
-		icon = GFX_goal_unknown
+		icon = GFX_goal_GRY_final_reform
 		prerequisite = { focus = GRY_steady_development }
 		relative_position_id = GRY_steady_development
 		x = 0
@@ -1660,7 +1660,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_accelerated_electrification
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_electrification
 		prerequisite = { focus = GRY_centralized_planning }
 		relative_position_id = GRY_centralized_planning
 		x = 2
@@ -1671,7 +1671,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_advanced_electric_rail
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_railroad
 		prerequisite = { focus = GRY_accelerated_electrification }
 		relative_position_id = GRY_accelerated_electrification
 		x = 0
@@ -1682,7 +1682,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_civilian_transportation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_truck
 		prerequisite = { focus = GRY_advanced_electric_rail }
 		relative_position_id = GRY_advanced_electric_rail
 		x = -1
@@ -1693,7 +1693,7 @@ focus_tree = {
 	}
 	focus = {
 		id = GRY_small_dams
-		icon = GFX_goal_unknown
+		icon = GFX_focus_focus_generic_build_dam
 		prerequisite = { focus = GRY_advanced_electric_rail }
 		relative_position_id = GRY_advanced_electric_rail
 		x = 1
