@@ -1,10 +1,30 @@
 ﻿l_english:
 ### COUNTRY NAMES & COSMETIC TAGS ###
- GAP: "Acute Forest" # or: Peasant Militia of the Acute Forest; Green Army of Prywhen
- GAP_DEF: "the Acute Forest"
- GAP_ADJ: "Acute Forest"
+ GAP: "Green Partisanship"
+ GAP_DEF: "the Green Partisanship"
+ GAP_ADJ: "Green Partisan"
+
+### PARTY NAMES ###
+ GAP_democratic_party: "Peasants"
+ GAP_democratic_party_long: "Peasants (Very Non-Radical)"
+ GAP_communism_party: "Peasants"
+ GAP_communism_party_long: "Peasants (Radical)"
+ GAP_fascism_party: "Peasants"
+ GAP_fascism_party_long: "Peasants (Very Radical)"
+ GAP_neutrality_party: "Peasants"
+ GAP_neutrality_party_long: "Peasants (Not Very Radical)"
+
+ GAP_democratic_party_later: "J5M"
+ GAP_democratic_party_later_long: "June 5 Movement"
+ GAP_communism_party_later: "SDAPW"
+ GAP_communism_party_later_long: "Social Democratic Alliance of Peasants and Workers"
+ GAP_fascism_party_later: "NVBG"
+ GAP_fascism_party_later_long: "National Vanguardist Brotherhood of the Greens"
+ GAP_neutrality_party_later: "SDAPW-HDC"
+ GAP_neutrality_party_later_long: "Social Democratic Alliance of Peasants and Workers (Home Defense Clique)"
 
 ### CHARACTERS ###
+ GAP_tudor_padurescu: "Tudor Pădurescu"
  GAP_trees: "Among the Trees"
 
 ### IDEAS ###

@@ -52,6 +52,7 @@ set_rule = {
 
 ### CHARACTERS ###
 # Leaders
+recruit_character = GAP_tudor_padurescu
 recruit_character = GAP_trees
 
 ### POLITICAL SETUP ###

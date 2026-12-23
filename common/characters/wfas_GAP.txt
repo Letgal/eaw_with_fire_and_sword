@@ -9,4 +9,20 @@ characters = {
 			expire = 1965.1.1
 		}
 	}
+	GAP_tudor_padurescu = {
+		name = GAP_tudor_padurescu
+		#portraits = { civilian = { large = "gfx/leaders/GAP/tudor_padurescu.tga" } }
+		country_leader = {
+			desc = GAP_tudor_padurescu_desc
+			ideology = anarchism
+			traits = { }
+			expire = 1965.1.1
+		}
+		country_leader = {
+			desc = GAP_tudor_padurescu_desc
+			ideology = liberation_front
+			traits = { }
+			expire = 1965.1.1
+		}
+	}
 }
