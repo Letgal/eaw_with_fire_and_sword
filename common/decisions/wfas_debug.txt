@@ -44,6 +44,7 @@ debug_decisions = {
 		complete_effect = { mark_focus_tree_layout_dirty = yes }
 	}
 
+	### GRY ###
 	wfas_GRY_chorna_rada_status = {
 		allowed = { original_tag = GRY }
 		visible = { has_country_flag = chorna_rada_in_progress }
@@ -196,5 +197,22 @@ debug_decisions = {
 		}
 		available = { has_event_target = hryf_spouse }
 		complete_effect = { clr_country_flag = hryf_spouse_focuses_faster }
+	}
+
+	### GAP ###
+	wfas_GAP_tag_june = {
+		icon = generic_PLACEHOLDER
+		allowed = { original_tag = GAP }
+		complete_effect = { set_cosmetic_tag = GAP_june }
+	}
+	wfas_GAP_tag_socdem = {
+		icon = generic_PLACEHOLDER
+		allowed = { original_tag = GAP }
+		complete_effect = { set_cosmetic_tag = GAP_socdem }
+	}
+	wfas_GAP_tag_brotherhood = {
+		icon = generic_PLACEHOLDER
+		allowed = { original_tag = GAP }
+		complete_effect = { set_cosmetic_tag = GAP_brotherhood }
 	}
 }
