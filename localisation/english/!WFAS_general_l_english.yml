@@ -1,7 +1,7 @@
 ﻿l_english:
 ### COUNTRY SELECTION ###
  WFAS_BOOKMARK: "£WFAS_bookmark_icon£"
- WFAS_BOOKMARK_TT: "§7Evi Valley - With Fire and Sword§!\n\n\n\n\n\n\n£WFAS_bookmark_art£\n\n\n\n\n\n\n§LA new era has not yet dawned on the Evi valley.§!"
+ WFAS_BOOKMARK_TT: "§7Evi Valley - With Fire and Sword§!\n\n\n\n\n\n\n£WFAS_bookmark_art£\n\n\n\n\n\n\n§LA new era has not yet dawned on the Evi Valley. When the Griffonian Empire collapsed, old and honorable nations of the region previously subjugated suddenly rediscovered their long-lost freedom—and the local peoples are widely known to be proud of their unrestricted liberty and resentful of any outside authority. Now they are once again free to forge their own destiny—if they can hold onto it. The world is changing rapidly around them, and it is not too late for them to still prepare for the future. Because if someone highly ambitious sets his sights on this beautiful land, the prideful nations of the Evi Valley may even have to band together, lest they perish and damn their people to many more centuries of enslavement.§!" # would be great to insert totiž after 'The world'. ~ L.H.
  wfas_GRY_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRY£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$GRY_GATHERING_STORM_DESC$"
  wfas_LUS_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_LUS£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$LUS_GATHERING_STORM_DESC$"
  wfas_GRW_bookmark_desc: "\n\n\n\n\n\n\n\n£GFX_WFAS_bookmark_map_GRW£\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n$GRW_GATHERING_STORM_DESC$"
