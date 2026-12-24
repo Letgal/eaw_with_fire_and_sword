@@ -20,7 +20,10 @@ add_ideas = {
 	lack_of_scientists
 	poverty2
 
-	GAP_last_stand
+	GAP_guerilla_forces
+	GAP_generational_poverty
+	GAP_spirit_of_the_forest
+	GAP_green_shadows
 }
 
 ### TECHNOLOGIES ###

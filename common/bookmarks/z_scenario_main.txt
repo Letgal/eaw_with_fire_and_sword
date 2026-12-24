@@ -178,7 +178,9 @@ bookmarks = {
 			ideology = neutrality
 			label = { WFAS_BOOKMARK }
 			ideas = {
-				#
+				GAP_guerilla_forces
+				GAP_generational_poverty
+				GAP_spirit_of_the_forest
 			}
 			focuses = {
 				#

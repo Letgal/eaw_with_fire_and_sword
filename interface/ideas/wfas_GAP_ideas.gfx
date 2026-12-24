@@ -1,0 +1,30 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_GAP_Brotherhood_legion_green"
+		texturefile = "gfx/interface/ideas/GAP/Brotherhood_legion_green.tga"
+	}
+	spriteType = {
+		name = "GFX_idea_GAP_Forest_Spirit_Green"
+		texturefile = "gfx/interface/ideas/GAP/Forest_Spirit_Green.tga"
+	}
+	spriteType = {
+		name = "GFX_idea_GAP_no_money_green"
+		texturefile = "gfx/interface/ideas/GAP/no_money_green.tga"
+	}
+	spriteType = {
+		name = "GFX_idea_GAP_Partisan_army"
+		texturefile = "gfx/interface/ideas/GAP/Partisan_army.tga"
+	}
+	spriteType = {
+		name = "GFX_idea_GAP_Protodemocracy_green"
+		texturefile = "gfx/interface/ideas/GAP/Protodemocracy_green.tga"
+	}
+	spriteType = {
+		name = "GFX_idea_GAP_Shadows_green"
+		texturefile = "gfx/interface/ideas/GAP/Shadows_green.tga"
+	}
+	spriteType = {
+		name = "GFX_idea_GAP_Very_cool_battle_green"
+		texturefile = "gfx/interface/ideas/GAP/Very_cool_battle_green.tga"
+	}
+}

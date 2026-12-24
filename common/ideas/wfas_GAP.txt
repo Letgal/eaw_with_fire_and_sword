@@ -1,9 +1,108 @@
 ideas = {
 	country = {
-		GAP_last_stand = {
-			picture = ast_volunteer_defence_corps
+		### STARTING SPIRITS ###
+		GAP_guerilla_forces = {
+			# (*) after the CW swaps to a spirit that removes all army bonuses and gives massive penalties. add to LATER SPIRITS. ~ L.H.
+			picture = GAP_Partisan_army
 			allowed = { original_tag = GAP }
-			modifier = { surrender_limit = 0.5 }
+			modifier = {
+				surrender_limit = 0.5
+				no_supply_grace = 36
+				training_time_factor = -0.1
+				army_speed_factor = 0.1
+				army_org_factor = -0.5
+				army_morale_factor = 0.1
+				equipment_capture_factor = 0.05
+			}
+		}
+		GAP_generational_poverty = {
+			picture = GAP_no_money_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				consumer_goods_factor = 0.15
+				production_factory_efficiency_gain_factor = -0.25
+				industrial_capacity_factory = -0.30
+				production_speed_buildings_factor = -0.5
+				supply_consumption_factor = -0.25
+				command_power_gain_mult = -0.2
+				stability_factor = -0.2
+				research_speed_factor = -0.5
+				line_change_production_efficiency_factor = -0.15
+				monthly_population = 0.3
+			}
+		}
+		GAP_spirit_of_the_forest = {
+			picture = GAP_Forest_Spirit_Green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+		GAP_green_shadows = {
+			picture = GAP_Shadows_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+
+		### LATER SPIRITS ###
+		GAP_the_duel = {
+			picture = GAP_Very_cool_battle_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+
+		### BALANCE OF POWER ###
+		GAP_brotherhood_legion_1 = {
+			name = GAP_brotherhood_legion
+			picture = GAP_Brotherhood_legion_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+		GAP_brotherhood_legion_2 = {
+			name = GAP_brotherhood_legion
+			picture = GAP_Brotherhood_legion_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+		GAP_brotherhood_legion_3 = {
+			name = GAP_brotherhood_legion
+			picture = GAP_Brotherhood_legion_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+		GAP_protodemocracy_1 = {
+			name = GAP_protodemocracy
+			picture = GAP_Protodemocracy_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+		GAP_protodemocracy_2 = {
+			name = GAP_protodemocracy
+			picture = GAP_Protodemocracy_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
+		}
+		GAP_protodemocracy_3 = {
+			name = GAP_protodemocracy
+			picture = GAP_Protodemocracy_green
+			allowed = { original_tag = GAP }
+			modifier = {
+				#
+			}
 		}
 	}
 }
