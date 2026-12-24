@@ -56,6 +56,12 @@ set_rule = {
 ### CHARACTERS ###
 # Leaders
 recruit_character = GAP_tudor_padurescu
+recruit_character = GAP_tomas_verguliev
+recruit_character = GAP_luminita_musetel
+recruit_character = GAP_rado_rusitchi
+recruit_character = GAP_catalin_muresan
+recruit_character = GAP_felix_donceanu
+recruit_character = GAP_marcu_stanescu
 recruit_character = GAP_trees
 
 ### POLITICAL SETUP ###

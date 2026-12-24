@@ -25,7 +25,12 @@
 
 ### CHARACTERS ###
  GAP_tudor_padurescu: "Tudor Pădurescu"
- GAP_trees: "Among the Trees"
+ GAP_tomas_verguliev: "Tomaš Verguliev"
+ GAP_luminita_musetel: "Luminiţa Muşetel" # or Luminica
+ GAP_rado_rusitchi: "Rado Ruşiţchi"
+ GAP_catalin_muresan: "Catalin Mureşan"
+ GAP_felix_donceanu: "Felix Donceanu"
+ GAP_marcu_stanescu: "Marcu Stanescu"
 
 ### IDEAS ###
  GAP_guerilla_forces: "Guerilla Forces"
@@ -43,3 +48,7 @@
  GAP_brotherhood_legion_3_desc: "The goodgriffs-Vergulievites are always on guard and ready to protect you! And stop listening to those spineless cowards and kulaks who try to convince you otherwise!"
  GAP_protodemocracy: "Protodemocracy"
  GAP_protodemocracy_1_desc: "We try to adhere to the principles of democracy as much as possible. It's just a shame that our possibilities are limited."
+
+### TRAITS ###
+ polite_revolutionary: "Polite Revolutionary" # female
+ always_in_second: "Always in Second" # male

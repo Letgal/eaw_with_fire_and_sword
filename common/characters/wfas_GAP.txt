@@ -11,7 +11,7 @@ characters = {
 	}
 	GAP_tudor_padurescu = {
 		name = GAP_tudor_padurescu
-		#portraits = { civilian = { large = "gfx/leaders/GAP/tudor_padurescu.tga" } }
+		portraits = { civilian = { large = "gfx/leaders/GAP/Padur.tga" } }
 		country_leader = {
 			desc = GAP_tudor_padurescu_desc
 			ideology = anarchism
@@ -23,6 +23,88 @@ characters = {
 			ideology = liberation_front
 			traits = { }
 			expire = 1965.1.1
+		}
+		field_marshal = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	GAP_tomas_verguliev = {
+		name = GAP_tomas_verguliev
+		portraits = { civilian = { large = "gfx/leaders/GAP/Verguliev.tga" } }
+		country_leader = {
+			desc = GAP_tomas_verguliev_desc
+			ideology = rexism
+			traits = { }
+			expire = 1965.1.1
+		}
+	}
+	GAP_luminita_musetel = {
+		name = GAP_luminita_musetel
+		gender = female
+		#portraits = { civilian = { large = "gfx/leaders/GAP/XXX.tga" } }
+		advisor = {
+			idea_token = GAP_luminita_musetel
+			slot = political_advisor
+			traits = { polite_revolutionary }
+		}
+	}
+	GAP_rado_rusitchi = {
+		name = GAP_rado_rusitchi
+		#portraits = { civilian = { large = "gfx/leaders/GAP/XXX.tga" } }
+		advisor = {
+			idea_token = GAP_rado_rusitchi
+			slot = political_advisor
+			traits = { always_in_second }
+		}
+		corps_commander = {
+			traits = { ranger }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	GAP_catalin_muresan = {
+		name = GAP_catalin_muresan
+		gender = female
+		#portraits = { civilian = { large = "gfx/leaders/GAP/XXX.tga" } }
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	GAP_felix_donceanu = {
+		name = GAP_felix_donceanu
+		#portraits = { civilian = { large = "gfx/leaders/GAP/XXX.tga" } }
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	GAP_marcu_stanescu = {
+		name = GAP_marcu_stanescu
+		#portraits = { civilian = { large = "gfx/leaders/GAP/XXX.tga" } }
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
 		}
 	}
 }
